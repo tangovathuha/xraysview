@@ -27,10 +27,10 @@ class ProcedureController extends Controller
 
     public function show(Procedure $procedure)
     {
-        $user = auth()->user();
+/*         $user = auth()->user();
         if ($procedure->examination->user_id !== $user->id) { //overi, ze procedures patri prihlasenemu uzivateli
             abort(403, 'Access denied.');
-        }
+        } */
 
         return [ //vrati data - obr + vysledek
             'id' => $procedure->id,
